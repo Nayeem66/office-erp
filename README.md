@@ -163,16 +163,16 @@ office-erp/
 | 1 | Project scaffolding | ✅ Done |
 | 2 | Docker Compose (Postgres + Redis + MinIO) | ✅ Done |
 | 3 | Auth module (JWT, RBAC, refresh, Angular login) | ✅ Done |
-| 4 | User management CRUD | ⬜ Next |
-| 5 | HR — Employee & Department CRUD | ⬜ |
-| 6 | HR — Leave management | ⬜ |
-| 7 | HR — Attendance tracking | ⬜ |
-| 8 | HR — Payroll & payslip PDF | ⬜ |
-| 9 | Inventory — Items & stock | ⬜ |
-| 10 | Inventory — Asset management | ⬜ |
-| 11 | Finance — Expense tracking | ⬜ |
-| 12 | Finance — Invoices & budget | ⬜ |
-| 13 | Projects — Project & task management | ⬜ |
-| 14 | Reports — Dashboard & charts | ⬜ |
+| 4 | User management CRUD | ✅ Done  |
+| 5 | HR — Employee & Department CRUD | ✅ Done  |
+| 6 | HR — Leave management | ✅ Done  |
+| 7 | HR — Attendance tracking | ✅ Done  |
+| 8 | HR — Payroll & payslip PDF | ✅ Done  |
+| 9 | Inventory — Items & stock | ✅ Done  |
+| 10 | Inventory — Asset management | ✅ Done  |
+| 11 | Finance — Expense tracking | ✅ Done  |
+| 12 | Finance — Invoices & budget | ✅ Done  |
+| 13 | Projects — Project & task management | ✅ Done  |
+| 14 | Reports — Dashboard & charts | ✅ Done  |
 | 15 | Kubernetes manifests + Helm | ⬜ |
 | 16 | CI/CD pipeline (GitHub Actions) | ⬜ |
